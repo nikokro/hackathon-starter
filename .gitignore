@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Builds
+dist/
+build/
+.next/
+out/
+
+# Environment & secrets — niemals committen
+.env
+.env.local
+.env.*.local
+
+# Vercel
+.vercel
+
+# OS / Editor
+.DS_Store
+*.log
+.idea/
+.vscode/
